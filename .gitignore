@@ -1,0 +1,18 @@
+# Скомпилированные бинарные файлы
+server
+client
+test_client
+generate_numbers
+analyze
+
+# Логи клиентов
+client_*.log
+
+# Сгенерированный файл с числами
+numbers.txt
+
+# Временные файлы
+/tmp/brownian_server.log
+/tmp/brownian_socket
+
+*.o
